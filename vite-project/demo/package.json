@@ -4,7 +4,7 @@
   "description": "Live demo of auto-like system",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node init && node server.js",
     "listen": "node tag-listener.js",
     "demo": "concurrently \"npm run start\" \"npm run listen\""
   },
